@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "u1",
+    "level": "A1",
+    "topic": "Hallo, ich bin…",
+    "icon": "👋",
+    "goal": "Introduce yourself and ask someone's name.",
+    "vocab": [
+      {
+        "de": "heißen",
+        "en": "to be called"
+      },
+      {
+        "de": "kommen aus",
+        "en": "to come from"
+      },
+      {
+        "de": "wohnen",
+        "en": "to live"
+      },
+      {
+        "de": "die Sprache",
+        "en": "language"
+      },
+      {
+        "de": "lernen",
+        "en": "to learn"
+      }
+    ],
+    "rule": "sein: ich bin, du bist, er/sie ist. heißen: ich heiße, du heißt. W-questions place the verb after the question word.",
+    "speak": "Hallo, ich heiße Jolene. Ich komme aus Myanmar und wohne in Potsdam.",
+    "scenario": "Introduce yourself: name, country, city and what you study.",
+    "listen": "Hallo! Ich bin Lina. Ich komme aus Österreich, aber ich wohne jetzt in Berlin. Ich lerne Deutsch und Englisch.",
+    "lq": "Wo wohnt Lina jetzt?",
+    "lo": [
+      "In Wien",
+      "In Berlin",
+      "In Potsdam"
+    ],
+    "li": 1,
+    "read": "Hallo, ich bin Paul. Ich bin 23 Jahre alt. Ich komme aus Hamburg und studiere in Potsdam. Meine Schwester wohnt in Berlin.",
+    "rq": "Wo studiert Paul?",
+    "ro": [
+      "In Potsdam",
+      "In Hamburg",
+      "In Berlin"
+    ],
+    "ri": 0,
+    "wp": "Write 3–4 sentences introducing yourself to a new classmate.",
+    "wm": "Hallo, ich heiße Jolene. Ich komme aus Myanmar. Ich wohne in Potsdam und studiere Digital Health.",
+    "cues": [
+      [
+        "heiße",
+        " bin"
+      ],
+      [
+        "komme"
+      ],
+      [
+        "wohne",
+        "studiere"
+      ]
+    ],
+    "gq": "Wie ___ du?",
+    "go": [
+      "heiße",
+      "heißt",
+      "heißen"
+    ],
+    "gi": 1,
+    "ge": "With du, heißen becomes heißt. The question begins with wie."
+  },
+  {
+    "id": "u2",
+    "level": "A1",
+    "topic": "Zahlen, Uhrzeit & Termine",
+    "icon": "⏰",
+    "goal": "Understand times, prices and appointments.",
+    "vocab": [
+      {
+        "de": "die Uhr",
+        "en": "clock / o’clock"
+      },
+      {
+        "de": "halb",
+        "en": "half (before the next hour)"
+      },
+      {
+        "de": "der Termin",
+        "en": "appointment"
+      },
+      {
+        "de": "der Montag",
+        "en": "Monday"
+      },
+      {
+        "de": "um",
+        "en": "at (time)"
+      }
+    ],
+    "rule": "Use um for clock times, am for days and im for months. Halb neun means 8:30.",
+    "speak": "Mein Termin ist am Dienstag um halb neun.",
+    "scenario": "Say when your next German class is and when you are free.",
+    "listen": "Guten Tag, Ihr Termin ist am Donnerstag um zehn Uhr fünfzehn. Bitte kommen Sie zehn Minuten früher.",
+    "lq": "Wann ist der Termin?",
+    "lo": [
+      "9:45",
+      "10:15",
+      "10:05"
+    ],
+    "li": 1,
+    "read": "Sprachkurs: Montag und Mittwoch, 14:00 bis 15:30 Uhr. Raum 203. Am Mittwoch findet der Unterricht online statt.",
+    "rq": "Wo ist der Kurs am Mittwoch?",
+    "ro": [
+      "In Raum 203",
+      "Online",
+      "In der Bibliothek"
+    ],
+    "ri": 1,
+    "wp": "Tell a friend you have time on Friday at 15:00 and suggest a meeting.",
+    "wm": "Hallo! Ich habe am Freitag um 15 Uhr Zeit. Wollen wir uns treffen?",
+    "cues": [
+      [
+        "freitag"
+      ],
+      [
+        "15",
+        "drei"
+      ],
+      [
+        "treffen"
+      ]
+    ],
+    "gq": "Der Kurs beginnt ___ Montag ___ acht Uhr.",
+    "go": [
+      "am / um",
+      "um / am",
+      "im / am"
+    ],
+    "gi": 0,
+    "ge": "Days take am; exact times take um."
+  },
+  {
+    "id": "u3",
+    "level": "A1",
+    "topic": "Café & Restaurant",
+    "icon": "☕",
+    "goal": "Order food politely and ask for the bill.",
+    "vocab": [
+      {
+        "de": "die Rechnung",
+        "en": "bill"
+      },
+      {
+        "de": "das Wasser",
+        "en": "water"
+      },
+      {
+        "de": "der Kaffee",
+        "en": "coffee"
+      },
+      {
+        "de": "bestellen",
+        "en": "to order"
+      },
+      {
+        "de": "möchten",
+        "en": "would like"
+      }
+    ],
+    "rule": "Ich möchte + accusative noun. Masculine der/ein becomes den/einen in accusative.",
+    "speak": "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.",
+    "scenario": "Order a drink and food, then ask for the price.",
+    "listen": "Guten Morgen! Ein Brötchen kostet zwei Euro, ein Kaffee drei Euro. Das Frühstück mit Saft kostet acht Euro.",
+    "lq": "Was kostet der Kaffee?",
+    "lo": [
+      "Zwei Euro",
+      "Drei Euro",
+      "Acht Euro"
+    ],
+    "li": 1,
+    "read": "Tagesangebot: Tomatensuppe 5 €, Salat 7 €, Tee 2 €. Die Küche schließt um 20 Uhr. Kartenzahlung ist möglich.",
+    "rq": "Kann man mit Karte bezahlen?",
+    "ro": [
+      "Ja",
+      "Nein",
+      "Das steht nicht da"
+    ],
+    "ri": 0,
+    "wp": "Write a short message reserving a table for two at 19:00.",
+    "wm": "Guten Tag, ich möchte einen Tisch für zwei Personen um 19 Uhr reservieren. Vielen Dank!",
+    "cues": [
+      [
+        "tisch"
+      ],
+      [
+        "zwei",
+        "2"
+      ],
+      [
+        "19",
+        "sieben"
+      ]
+    ],
+    "gq": "Ich nehme ___ Tee.",
+    "go": [
+      "ein",
+      "eine",
+      "einen"
+    ],
+    "gi": 2,
+    "ge": "Tee is masculine; the direct object is einen Tee."
+  },
+  {
+    "id": "u4",
+    "level": "A1",
+    "topic": "Einkaufen & Preise",
+    "icon": "🛒",
+    "goal": "Ask about prices, sizes and availability.",
+    "vocab": [
+      {
+        "de": "der Preis",
+        "en": "price"
+      },
+      {
+        "de": "die Größe",
+        "en": "size"
+      },
+      {
+        "de": "günstig",
+        "en": "inexpensive"
+      },
+      {
+        "de": "teuer",
+        "en": "expensive"
+      },
+      {
+        "de": "kosten",
+        "en": "to cost"
+      }
+    ],
+    "rule": "Was kostet …? Wie viel kosten …? Use ist for singular and sind for plural.",
+    "speak": "Entschuldigung, wie viel kostet diese Jacke? Haben Sie sie in Größe S?",
+    "scenario": "Ask for a different size and whether you can pay by card.",
+    "listen": "Die rote Jacke kostet vierzig Euro. Die blaue Jacke ist heute im Angebot und kostet fünfundzwanzig Euro.",
+    "lq": "Welche Jacke ist günstiger?",
+    "lo": [
+      "Die rote",
+      "Die blaue",
+      "Beide gleich"
+    ],
+    "li": 1,
+    "read": "Supermarkt: Heute Äpfel 1,99 € pro Kilo. Milch 1,19 €. Am Sonntag geschlossen. Geöffnet Montag bis Samstag von 8 bis 21 Uhr.",
+    "rq": "Wann ist der Laden geschlossen?",
+    "ro": [
+      "Am Samstag",
+      "Am Sonntag",
+      "Am Montag"
+    ],
+    "ri": 1,
+    "wp": "Write a shopping message asking a friend to buy milk and bread.",
+    "wm": "Kannst du bitte Milch und Brot kaufen? Vielen Dank!",
+    "cues": [
+      [
+        "milch"
+      ],
+      [
+        "brot"
+      ],
+      [
+        "kaufen",
+        "mitbringen"
+      ]
+    ],
+    "gq": "Wie viel ___ die Schuhe?",
+    "go": [
+      "kostet",
+      "kosten",
+      "koste"
+    ],
+    "gi": 1,
+    "ge": "Schuhe is plural, so use kosten."
+  },
+  {
+    "id": "u5",
+    "level": "A1",
+    "topic": "Unterwegs in der Stadt",
+    "icon": "🚆",
+    "goal": "Ask for directions and understand public transport.",
+    "vocab": [
+      {
+        "de": "der Bahnhof",
+        "en": "train station"
+      },
+      {
+        "de": "die Haltestelle",
+        "en": "stop"
+      },
+      {
+        "de": "geradeaus",
+        "en": "straight ahead"
+      },
+      {
+        "de": "links",
+        "en": "left"
+      },
+      {
+        "de": "rechts",
+        "en": "right"
+      }
+    ],
+    "rule": "Imperatives with Sie: Gehen Sie …! Fahren Sie …! Wo ist …? Wie komme ich zum Bahnhof?",
+    "speak": "Entschuldigung, wie komme ich zum Bahnhof? Muss ich hier links gehen?",
+    "scenario": "Ask how to get to the university by bus.",
+    "listen": "Der Bus Nummer sechs fährt heute nicht zum Bahnhof. Bitte nehmen Sie die Straßenbahn Nummer zwei. Sie fährt in fünf Minuten.",
+    "lq": "Welche Linie fährt zum Bahnhof?",
+    "lo": [
+      "Bus 6",
+      "Straßenbahn 2",
+      "Bus 2"
+    ],
+    "li": 1,
+    "read": "Die Bibliothek ist neben der Post. Vom Bahnhof gehen Sie geradeaus bis zur Ampel. Dort biegen Sie rechts ab.",
+    "rq": "Wo biegen Sie rechts ab?",
+    "ro": [
+      "Am Bahnhof",
+      "An der Ampel",
+      "An der Post"
+    ],
+    "ri": 1,
+    "wp": "Text a friend that you are at the station and will arrive in ten minutes.",
+    "wm": "Ich bin am Bahnhof. Ich komme in zehn Minuten.",
+    "cues": [
+      [
+        "bahnhof"
+      ],
+      [
+        "zehn",
+        "10"
+      ],
+      [
+        "komme",
+        "bin da"
+      ]
+    ],
+    "gq": "Gehen ___ bitte geradeaus.",
+    "go": [
+      "du",
+      "Sie",
+      "ich"
+    ],
+    "gi": 1,
+    "ge": "The polite imperative uses verb + Sie."
+  },
+  {
+    "id": "u6",
+    "level": "A1",
+    "topic": "Wohnen & Haushalt",
+    "icon": "🏠",
+    "goal": "Describe your home and report a simple problem.",
+    "vocab": [
+      {
+        "de": "die Wohnung",
+        "en": "apartment"
+      },
+      {
+        "de": "das Zimmer",
+        "en": "room"
+      },
+      {
+        "de": "die Heizung",
+        "en": "heating"
+      },
+      {
+        "de": "die Miete",
+        "en": "rent"
+      },
+      {
+        "de": "kaputt",
+        "en": "broken"
+      }
+    ],
+    "rule": "Nominative articles der/die/das; negation with kein/keine for nouns and nicht for adjectives or actions.",
+    "speak": "Ich wohne in einem kleinen Zimmer. Meine Heizung funktioniert nicht.",
+    "scenario": "Describe your room and say what furniture you have.",
+    "listen": "Die Wohnung hat zwei Zimmer und einen Balkon. Die Miete beträgt sechshundert Euro im Monat. Strom ist nicht inklusive.",
+    "lq": "Was ist nicht in der Miete enthalten?",
+    "lo": [
+      "Der Balkon",
+      "Strom",
+      "Die Zimmer"
+    ],
+    "li": 1,
+    "read": "Liebe Bewohnerinnen und Bewohner, am Dienstag gibt es von 9 bis 12 Uhr kein warmes Wasser. Vielen Dank für Ihr Verständnis.",
+    "rq": "Wann gibt es kein warmes Wasser?",
+    "ro": [
+      "Dienstagvormittag",
+      "Dienstagabend",
+      "Mittwochvormittag"
+    ],
+    "ri": 0,
+    "wp": "Write a short message to your landlord: the heating does not work; ask for help.",
+    "wm": "Guten Tag, meine Heizung funktioniert nicht. Können Sie mir bitte helfen? Vielen Dank.",
+    "cues": [
+      [
+        "heizung"
+      ],
+      [
+        "nicht",
+        "kaputt"
+      ],
+      [
+        "helfen",
+        "reparieren"
+      ]
+    ],
+    "gq": "Ich habe ___ Balkon.",
+    "go": [
+      "kein",
+      "keine",
+      "keinen"
+    ],
+    "gi": 2,
+    "ge": "Balkon is masculine and accusative after haben: keinen."
+  },
+  {
+    "id": "u7",
+    "level": "A1",
+    "topic": "Mein Alltag",
+    "icon": "📅",
+    "goal": "Describe routines and use separable verbs.",
+    "vocab": [
+      {
+        "de": "aufstehen",
+        "en": "to get up"
+      },
+      {
+        "de": "frühstücken",
+        "en": "to have breakfast"
+      },
+      {
+        "de": "anfangen",
+        "en": "to start"
+      },
+      {
+        "de": "die Vorlesung",
+        "en": "lecture"
+      },
+      {
+        "de": "einkaufen",
+        "en": "to shop"
+      }
+    ],
+    "rule": "In a main clause the conjugated verb occupies position 2; separable prefix goes to the end: Ich stehe um sieben auf.",
+    "speak": "Ich stehe um sieben Uhr auf und fange um neun mit dem Studium an.",
+    "scenario": "Describe your morning and evening routine.",
+    "listen": "Mara steht jeden Tag um sechs Uhr auf. Um acht beginnt ihre Arbeit. Abends kauft sie ein und kocht.",
+    "lq": "Was macht Mara abends?",
+    "lo": [
+      "Sie arbeitet",
+      "Sie kauft ein und kocht",
+      "Sie schläft um sechs"
+    ],
+    "li": 1,
+    "read": "Mein Tagesplan: 8 Uhr Frühstück, 10 Uhr Vorlesung, 13 Uhr Mittagessen, 17 Uhr Sport. Danach lerne ich Deutsch.",
+    "rq": "Was macht die Person um 17 Uhr?",
+    "ro": [
+      "Sport",
+      "Deutsch lernen",
+      "Frühstück"
+    ],
+    "ri": 0,
+    "wp": "Describe your typical weekday in three sentences.",
+    "wm": "Ich stehe um sieben Uhr auf. Dann gehe ich zur Uni. Abends lerne ich Deutsch.",
+    "cues": [
+      [
+        "ich"
+      ],
+      [
+        "dann",
+        "abends",
+        "morgens"
+      ],
+      [
+        "uhr"
+      ]
+    ],
+    "gq": "Wann ___ du morgen ___?",
+    "go": [
+      "stehst / auf",
+      "aufstehst / –",
+      "steht / auf"
+    ],
+    "gi": 0,
+    "ge": "Aufstehen separates in a main question: Wann stehst du … auf?"
+  },
+  {
+    "id": "u8",
+    "level": "A1",
+    "topic": "Familie & Freunde",
+    "icon": "👥",
+    "goal": "Talk about people and invitations.",
+    "vocab": [
+      {
+        "de": "die Familie",
+        "en": "family"
+      },
+      {
+        "de": "der Bruder",
+        "en": "brother"
+      },
+      {
+        "de": "die Schwester",
+        "en": "sister"
+      },
+      {
+        "de": "die Freundin",
+        "en": "female friend"
+      },
+      {
+        "de": "besuchen",
+        "en": "to visit"
+      }
+    ],
+    "rule": "Possessives: mein Vater, meine Mutter, meine Freunde; dein/deine, sein/seine, ihr/ihre.",
+    "speak": "Meine Freundin wohnt in Berlin. Wir treffen uns oft am Wochenende.",
+    "scenario": "Describe a person you know and what you do together.",
+    "listen": "Nina hat zwei Brüder und keine Schwester. Am Samstag besucht sie ihre Eltern. Sie wohnen in Leipzig.",
+    "lq": "Wen besucht Nina am Samstag?",
+    "lo": [
+      "Ihre Brüder",
+      "Ihre Eltern",
+      "Ihre Freundin"
+    ],
+    "li": 1,
+    "read": "Hallo Sara, ich feiere am Samstag meinen Geburtstag. Die Party beginnt um 18 Uhr bei mir zu Hause. Bring bitte etwas zu trinken mit.",
+    "rq": "Was soll Sara mitbringen?",
+    "ro": [
+      "Essen",
+      "Ein Geschenk",
+      "Etwas zu trinken"
+    ],
+    "ri": 2,
+    "wp": "Accept an invitation and ask what to bring.",
+    "wm": "Danke für die Einladung! Ich komme gern. Was soll ich mitbringen?",
+    "cues": [
+      [
+        "danke"
+      ],
+      [
+        "komme",
+        "gern"
+      ],
+      [
+        "mitbringen"
+      ]
+    ],
+    "gq": "Das ist ___ Schwester.",
+    "go": [
+      "mein",
+      "meine",
+      "meinen"
+    ],
+    "gi": 1,
+    "ge": "Schwester is feminine nominative: meine Schwester."
+  },
+  {
+    "id": "u9",
+    "level": "A1",
+    "topic": "Gesundheit & Apotheke",
+    "icon": "🩺",
+    "goal": "Explain simple symptoms and request an appointment.",
+    "vocab": [
+      {
+        "de": "der Kopf",
+        "en": "head"
+      },
+      {
+        "de": "die Schmerzen",
+        "en": "pain"
+      },
+      {
+        "de": "krank",
+        "en": "ill"
+      },
+      {
+        "de": "das Rezept",
+        "en": "prescription"
+      },
+      {
+        "de": "die Apotheke",
+        "en": "pharmacy"
+      }
+    ],
+    "rule": "Modal verbs: ich muss, du musst, ich kann, du kannst. The infinitive goes to the end.",
+    "speak": "Ich habe seit gestern Kopfschmerzen. Kann ich heute einen Termin bekommen?",
+    "scenario": "Tell a doctor's receptionist what hurts and since when.",
+    "listen": "Die Praxis ist heute bis zwölf Uhr geöffnet. Am Nachmittag ist die Ärztin nicht da. Morgen sind Termine ab neun Uhr frei.",
+    "lq": "Wann sind morgen Termine frei?",
+    "lo": [
+      "Ab 12 Uhr",
+      "Ab 9 Uhr",
+      "Heute Nachmittag"
+    ],
+    "li": 1,
+    "read": "Apotheke am Markt: Montag bis Freitag 8–18 Uhr, Samstag 9–13 Uhr. Notdienstinformationen stehen an der Tür.",
+    "rq": "Wann schließt die Apotheke am Samstag?",
+    "ro": [
+      "Um 18 Uhr",
+      "Um 9 Uhr",
+      "Um 13 Uhr"
+    ],
+    "ri": 2,
+    "wp": "Write a message to your teacher saying you are ill and cannot attend class.",
+    "wm": "Guten Tag, ich bin krank und kann heute nicht zum Kurs kommen. Vielen Dank für Ihr Verständnis.",
+    "cues": [
+      [
+        "krank"
+      ],
+      [
+        "nicht"
+      ],
+      [
+        "kurs",
+        "unterricht"
+      ]
+    ],
+    "gq": "Ich muss heute zum Arzt ___.",
+    "go": [
+      "gehe",
+      "gehen",
+      "geht"
+    ],
+    "gi": 1,
+    "ge": "The second verb stays in the infinitive after muss."
+  },
+  {
+    "id": "u10",
+    "level": "A1",
+    "topic": "Freizeit & Wetter",
+    "icon": "🌤️",
+    "goal": "Make plans and talk about hobbies and weather.",
+    "vocab": [
+      {
+        "de": "das Wetter",
+        "en": "weather"
+      },
+      {
+        "de": "der Spaziergang",
+        "en": "walk"
+      },
+      {
+        "de": "regnen",
+        "en": "to rain"
+      },
+      {
+        "de": "schwimmen",
+        "en": "to swim"
+      },
+      {
+        "de": "das Wochenende",
+        "en": "weekend"
+      }
+    ],
+    "rule": "gern follows the verb or subject: Ich lese gern. Ich würde gern … is a useful polite phrase.",
+    "speak": "Am Wochenende gehe ich gern spazieren, wenn das Wetter schön ist.",
+    "scenario": "Suggest a weekend activity and give an alternative for rain.",
+    "listen": "Am Samstag regnet es am Vormittag. Am Nachmittag scheint die Sonne. Am Sonntag ist es den ganzen Tag kalt.",
+    "lq": "Wann scheint die Sonne?",
+    "lo": [
+      "Samstagvormittag",
+      "Samstagnachmittag",
+      "Sonntag"
+    ],
+    "li": 1,
+    "read": "Kino am Park: Der Film beginnt am Freitag um 19:30 Uhr. Eintritt 9 €. Karten gibt es online und an der Kasse.",
+    "rq": "Wo kann man Karten kaufen?",
+    "ro": [
+      "Nur online",
+      "Online und an der Kasse",
+      "Nur an der Kasse"
+    ],
+    "ri": 1,
+    "wp": "Invite a friend to go to the cinema and suggest a time.",
+    "wm": "Hast du am Freitag Zeit? Wollen wir um 19 Uhr ins Kino gehen?",
+    "cues": [
+      [
+        "freitag"
+      ],
+      [
+        "kino"
+      ],
+      [
+        "19",
+        "sieben"
+      ]
+    ],
+    "gq": "Ich ___ gern Musik.",
+    "go": [
+      "höre",
+      "hören",
+      "hörst"
+    ],
+    "gi": 0,
+    "ge": "Ich takes höre in the present tense."
+  },
+  {
+    "id": "u11",
+    "level": "A2",
+    "topic": "Vergangenheit erzählen",
+    "icon": "🕰️",
+    "goal": "Tell a story about yesterday and last weekend.",
+    "vocab": [
+      {
+        "de": "gestern",
+        "en": "yesterday"
+      },
+      {
+        "de": "passieren",
+        "en": "to happen"
+      },
+      {
+        "de": "die Reise",
+        "en": "trip"
+      },
+      {
+        "de": "ankommen",
+        "en": "to arrive"
+      },
+      {
+        "de": "vergessen",
+        "en": "to forget"
+      }
+    ],
+    "rule": "Perfekt: haben/sein + Partizip II. Movement with change of location often takes sein: ich bin gefahren; ich habe gelernt.",
+    "speak": "Gestern bin ich zur Uni gefahren. Danach habe ich in der Bibliothek gelernt.",
+    "scenario": "Tell a friend what you did last weekend using three Perfekt verbs.",
+    "listen": "Am Wochenende ist Julia nach Dresden gefahren. Sie hat ein Museum besucht und am Sonntag ihre Tante getroffen. Am Abend ist sie zurückgekommen.",
+    "lq": "Was hat Julia am Sonntag gemacht?",
+    "lo": [
+      "Ein Museum besucht",
+      "Ihre Tante getroffen",
+      "Gearbeitet"
+    ],
+    "li": 1,
+    "read": "Hallo Tom, gestern habe ich den Zug verpasst. Deshalb bin ich erst um 20 Uhr angekommen. Zum Glück hat mich Lisa abgeholt.",
+    "rq": "Warum kam die Person spät an?",
+    "ro": [
+      "Der Zug war zu früh",
+      "Sie hat den Zug verpasst",
+      "Lisa war nicht da"
+    ],
+    "ri": 1,
+    "wp": "Write three sentences about yesterday using haben and sein.",
+    "wm": "Gestern bin ich nach Berlin gefahren. Ich habe dort einen Freund getroffen. Abends bin ich nach Hause gekommen.",
+    "cues": [
+      [
+        "bin"
+      ],
+      [
+        "habe"
+      ],
+      [
+        "gefahren",
+        "gekommen",
+        "gelaufen"
+      ]
+    ],
+    "gq": "Ich ___ gestern nach Berlin gefahren.",
+    "go": [
+      "habe",
+      "bin",
+      "war"
+    ],
+    "gi": 1,
+    "ge": "Fahren with a destination normally forms Perfekt with sein."
+  },
+  {
+    "id": "u12",
+    "level": "A2",
+    "topic": "Universität & Studium",
+    "icon": "🎓",
+    "goal": "Discuss courses, exams and study difficulties.",
+    "vocab": [
+      {
+        "de": "die Prüfung",
+        "en": "exam"
+      },
+      {
+        "de": "die Anmeldung",
+        "en": "registration"
+      },
+      {
+        "de": "die Vorlesung",
+        "en": "lecture"
+      },
+      {
+        "de": "bestehen",
+        "en": "to pass"
+      },
+      {
+        "de": "die Frist",
+        "en": "deadline"
+      }
+    ],
+    "rule": "weil sends the finite verb to the end. Ich lerne, weil ich eine Prüfung habe.",
+    "speak": "Ich lerne jeden Tag Deutsch, weil ich die A2-Prüfung bestehen möchte.",
+    "scenario": "Explain your degree, your timetable and why you are learning German.",
+    "listen": "Die Vorlesung am Montag fällt aus. Die nächste Sitzung findet am Mittwoch um zehn Uhr statt. Die Hausaufgabe muss bis Dienstag abgegeben werden.",
+    "lq": "Wann muss die Hausaufgabe abgegeben werden?",
+    "lo": [
+      "Montag",
+      "Dienstag",
+      "Mittwoch"
+    ],
+    "li": 1,
+    "read": "Die Prüfungsanmeldung ist bis zum 15. Januar möglich. Melden Sie sich im Portal an. Nach Ablauf der Frist ist eine Anmeldung nur in Ausnahmefällen möglich.",
+    "rq": "Wie meldet man sich normalerweise an?",
+    "ro": [
+      "Per Telefon",
+      "Im Portal",
+      "Im Prüfungsraum"
+    ],
+    "ri": 1,
+    "wp": "Write a polite email asking your teacher when the exam is and how to register.",
+    "wm": "Guten Tag, könnten Sie mir bitte sagen, wann die Prüfung stattfindet und wie ich mich anmelden kann? Vielen Dank.",
+    "cues": [
+      [
+        "prüfung"
+      ],
+      [
+        "anmelden",
+        "anmeldung"
+      ],
+      [
+        "bitte",
+        "könnten"
+      ]
+    ],
+    "gq": "Ich lerne, weil ich morgen eine Prüfung ___.",
+    "go": [
+      "habe",
+      "haben",
+      "hat"
+    ],
+    "gi": 0,
+    "ge": "In a weil-clause the finite verb is at the end and agrees with ich."
+  },
+  {
+    "id": "u13",
+    "level": "A2",
+    "topic": "Arbeit & Bewerbung",
+    "icon": "💼",
+    "goal": "Describe experience, availability and job preferences.",
+    "vocab": [
+      {
+        "de": "die Bewerbung",
+        "en": "application"
+      },
+      {
+        "de": "die Stelle",
+        "en": "position"
+      },
+      {
+        "de": "die Arbeitszeit",
+        "en": "working hours"
+      },
+      {
+        "de": "die Erfahrung",
+        "en": "experience"
+      },
+      {
+        "de": "verdienen",
+        "en": "to earn"
+      }
+    ],
+    "rule": "Modal verbs in past: konnte, musste, wollte. Polite requests: Könnten Sie …? Ich würde gern …",
+    "speak": "Ich arbeite als studentische Hilfskraft und kann fünfzehn Stunden pro Woche arbeiten.",
+    "scenario": "Explain your work experience and ask about a flexible schedule.",
+    "listen": "Wir suchen eine studentische Hilfskraft für zehn Stunden pro Woche. Die Arbeit kann teilweise von zu Hause erledigt werden. Bewerbungen bitte bis Freitag.",
+    "lq": "Wie viele Stunden pro Woche sind vorgesehen?",
+    "lo": [
+      "Fünfzehn",
+      "Zehn",
+      "Zwanzig"
+    ],
+    "li": 1,
+    "read": "Gesucht: Unterstützung im Büro. Gute Englischkenntnisse erforderlich. Deutschkenntnisse sind von Vorteil. Arbeitsbeginn im Februar.",
+    "rq": "Welche Sprachkenntnisse sind erforderlich?",
+    "ro": [
+      "Nur Deutsch",
+      "Englisch",
+      "Französisch"
+    ],
+    "ri": 1,
+    "wp": "Write a short email expressing interest in a student job and mentioning your availability.",
+    "wm": "Guten Tag, ich interessiere mich für die Stelle. Ich kann 15 Stunden pro Woche arbeiten. Ich freue mich auf Ihre Antwort.",
+    "cues": [
+      [
+        "stelle"
+      ],
+      [
+        "stunden"
+      ],
+      [
+        "arbeiten"
+      ]
+    ],
+    "gq": "___ Sie mir die Arbeitszeiten nennen?",
+    "go": [
+      "Könnten",
+      "Könnt",
+      "Kannst"
+    ],
+    "gi": 0,
+    "ge": "Könnten Sie is the polite conditional request."
+  },
+  {
+    "id": "u14",
+    "level": "A2",
+    "topic": "Wohnung & Reparaturen",
+    "icon": "🔧",
+    "goal": "Report problems and arrange a repair appointment.",
+    "vocab": [
+      {
+        "de": "der Vermieter",
+        "en": "landlord"
+      },
+      {
+        "de": "die Reparatur",
+        "en": "repair"
+      },
+      {
+        "de": "der Schaden",
+        "en": "damage"
+      },
+      {
+        "de": "vereinbaren",
+        "en": "to arrange"
+      },
+      {
+        "de": "dringend",
+        "en": "urgent"
+      }
+    ],
+    "rule": "Dative after mit, bei, von, zu, aus, nach, seit. In/auf/an take dative for location, accusative for destination.",
+    "speak": "Seit drei Tagen funktioniert die Heizung nicht. Könnten Sie bitte einen Techniker schicken?",
+    "scenario": "Call the housing office, explain the problem and arrange a time.",
+    "listen": "Der Techniker kann morgen zwischen acht und zehn Uhr kommen. Falls Sie nicht zu Hause sind, rufen Sie bitte heute noch das Büro an.",
+    "lq": "Was sollen Sie tun, wenn Sie nicht da sind?",
+    "lo": [
+      "Morgen warten",
+      "Heute das Büro anrufen",
+      "Den Techniker besuchen"
+    ],
+    "li": 1,
+    "read": "Die Reparaturarbeiten beginnen am Montag. Der Aufzug bleibt bis Mittwoch außer Betrieb. Bitte benutzen Sie das Treppenhaus.",
+    "rq": "Bis wann funktioniert der Aufzug nicht?",
+    "ro": [
+      "Bis Montag",
+      "Bis Mittwoch",
+      "Bis Freitag"
+    ],
+    "ri": 1,
+    "wp": "Write to the housing office about a broken heater and ask for an appointment.",
+    "wm": "Guten Tag, seit Montag funktioniert meine Heizung nicht. Könnten Sie bitte einen Termin für die Reparatur vereinbaren? Vielen Dank.",
+    "cues": [
+      [
+        "heizung"
+      ],
+      [
+        "termin",
+        "reparatur"
+      ],
+      [
+        "nicht",
+        "kaputt"
+      ]
+    ],
+    "gq": "Ich spreche mit ___ Vermieter.",
+    "go": [
+      "der",
+      "den",
+      "dem"
+    ],
+    "gi": 2,
+    "ge": "Mit always takes dative: mit dem Vermieter."
+  },
+  {
+    "id": "u15",
+    "level": "A2",
+    "topic": "Beim Arzt & Gesundheit",
+    "icon": "🩹",
+    "goal": "Explain symptoms, duration and a doctor's instructions.",
+    "vocab": [
+      {
+        "de": "die Untersuchung",
+        "en": "examination"
+      },
+      {
+        "de": "die Beschwerden",
+        "en": "symptoms"
+      },
+      {
+        "de": "die Tablette",
+        "en": "tablet"
+      },
+      {
+        "de": "die Überweisung",
+        "en": "referral"
+      },
+      {
+        "de": "die Versicherung",
+        "en": "insurance"
+      }
+    ],
+    "rule": "Seit + dative describes duration continuing to now. Use present tense: Seit einer Woche habe ich …",
+    "speak": "Seit zwei Tagen habe ich Halsschmerzen. Ich möchte einen Termin vereinbaren.",
+    "scenario": "Explain symptoms, duration and ask whether you need an appointment.",
+    "listen": "Bitte bringen Sie Ihre Versichertenkarte zum Termin mit. Sie müssen zehn Minuten früher da sein. Wenn Sie nicht kommen können, sagen Sie bitte rechtzeitig ab.",
+    "lq": "Was sollen Sie mitbringen?",
+    "lo": [
+      "Eine Tablette",
+      "Die Versichertenkarte",
+      "Einen Brief"
+    ],
+    "li": 1,
+    "read": "Ihre Kontrolluntersuchung findet am 12. März um 11 Uhr statt. Bitte bringen Sie den aktuellen Medikamentenplan mit. Bei Fragen rufen Sie uns an.",
+    "rq": "Was soll mitgebracht werden?",
+    "ro": [
+      "Der Medikamentenplan",
+      "Nur der Ausweis",
+      "Ein Rezept"
+    ],
+    "ri": 0,
+    "wp": "Write a message requesting a new appointment because you cannot attend the old one.",
+    "wm": "Guten Tag, leider kann ich meinen Termin am Dienstag nicht wahrnehmen. Könnte ich bitte einen neuen Termin bekommen?",
+    "cues": [
+      [
+        "termin"
+      ],
+      [
+        "nicht"
+      ],
+      [
+        "neu",
+        "verschieben"
+      ]
+    ],
+    "gq": "Seit ___ Woche habe ich Beschwerden.",
+    "go": [
+      "eine",
+      "einer",
+      "einen"
+    ],
+    "gi": 1,
+    "ge": "Seit takes dative; feminine eine becomes einer."
+  },
+  {
+    "id": "u16",
+    "level": "A2",
+    "topic": "Reisen & Verspätungen",
+    "icon": "🚄",
+    "goal": "Handle delays and ask for alternative routes.",
+    "vocab": [
+      {
+        "de": "die Verspätung",
+        "en": "delay"
+      },
+      {
+        "de": "der Anschluss",
+        "en": "connection"
+      },
+      {
+        "de": "umsteigen",
+        "en": "to change trains"
+      },
+      {
+        "de": "ausfallen",
+        "en": "to be cancelled"
+      },
+      {
+        "de": "die Fahrkarte",
+        "en": "ticket"
+      }
+    ],
+    "rule": "Deshalb and trotzdem occupy position 1, followed by the finite verb: Deshalb nehme ich den Bus.",
+    "speak": "Mein Zug hat Verspätung. Deshalb verpasse ich wahrscheinlich meinen Anschluss.",
+    "scenario": "Ask station staff about a missed connection and the next train.",
+    "listen": "Wegen einer Störung fällt der Zug nach Hamburg aus. Reisende nach Hamburg nehmen bitte den Zug um vierzehn Uhr zwanzig von Gleis sieben.",
+    "lq": "Von welchem Gleis fährt der Ersatzzug?",
+    "lo": [
+      "Gleis 4",
+      "Gleis 7",
+      "Gleis 14"
+    ],
+    "li": 1,
+    "read": "Ihr Zug hat voraussichtlich 30 Minuten Verspätung. Fahrgäste mit Anschluss nach Leipzig können den nächsten Zug um 16:42 Uhr nutzen.",
+    "rq": "Wie lange ist die Verspätung voraussichtlich?",
+    "ro": [
+      "42 Minuten",
+      "30 Minuten",
+      "16 Minuten"
+    ],
+    "ri": 1,
+    "wp": "Tell a friend that your train is delayed and you will arrive later.",
+    "wm": "Mein Zug hat leider 30 Minuten Verspätung. Deshalb komme ich etwas später an. Bis gleich!",
+    "cues": [
+      [
+        "verspätung"
+      ],
+      [
+        "später"
+      ],
+      [
+        "zug"
+      ]
+    ],
+    "gq": "Der Zug fällt aus. Deshalb ___ ich den Bus.",
+    "go": [
+      "ich nehme",
+      "nehme",
+      "nehmen"
+    ],
+    "gi": 1,
+    "ge": "After deshalb, the finite verb comes before the subject."
+  },
+  {
+    "id": "u17",
+    "level": "A2",
+    "topic": "Einladungen & Pläne",
+    "icon": "🎉",
+    "goal": "Negotiate plans, accept and decline politely.",
+    "vocab": [
+      {
+        "de": "vorschlagen",
+        "en": "to suggest"
+      },
+      {
+        "de": "absagen",
+        "en": "to cancel"
+      },
+      {
+        "de": "verschieben",
+        "en": "to postpone"
+      },
+      {
+        "de": "Zeit haben",
+        "en": "to have time"
+      },
+      {
+        "de": "einverstanden",
+        "en": "agreed"
+      }
+    ],
+    "rule": "Wenn introduces a subordinate clause: Wenn du Zeit hast, können wir uns treffen. After the clause, finite verb first.",
+    "speak": "Wenn du am Samstag Zeit hast, können wir zusammen kochen. Sonst treffen wir uns am Sonntag.",
+    "scenario": "Plan a meeting with a friend and negotiate the date, place and time.",
+    "listen": "Ich kann am Freitag leider nicht, weil ich arbeiten muss. Am Samstag bin ich bis drei Uhr frei. Wollen wir uns um elf im Café treffen?",
+    "lq": "Wann möchte die Person sich treffen?",
+    "lo": [
+      "Freitag um elf",
+      "Samstag um elf",
+      "Samstag um drei"
+    ],
+    "li": 1,
+    "read": "Liebe Kim, vielen Dank für die Einladung. Leider habe ich an diesem Tag Besuch. Könnten wir uns stattdessen nächste Woche treffen?",
+    "rq": "Warum kann die Person nicht kommen?",
+    "ro": [
+      "Sie hat Besuch",
+      "Sie ist krank",
+      "Sie arbeitet"
+    ],
+    "ri": 0,
+    "wp": "Decline an invitation politely and propose an alternative.",
+    "wm": "Vielen Dank für deine Einladung! Leider kann ich am Freitag nicht kommen. Wollen wir uns am Samstag treffen?",
+    "cues": [
+      [
+        "dank"
+      ],
+      [
+        "leider",
+        "nicht"
+      ],
+      [
+        "samstag",
+        "sonntag",
+        "nächste"
+      ]
+    ],
+    "gq": "Wenn du Zeit ___, können wir ins Kino gehen.",
+    "go": [
+      "hast",
+      "haben",
+      "hat"
+    ],
+    "gi": 0,
+    "ge": "The finite verb hast belongs at the end of the wenn-clause."
+  },
+  {
+    "id": "u18",
+    "level": "A2",
+    "topic": "Vergleichen & Entscheidungen",
+    "icon": "⚖️",
+    "goal": "Compare products and explain preferences.",
+    "vocab": [
+      {
+        "de": "günstiger",
+        "en": "cheaper"
+      },
+      {
+        "de": "bequemer",
+        "en": "more comfortable"
+      },
+      {
+        "de": "am besten",
+        "en": "best"
+      },
+      {
+        "de": "die Auswahl",
+        "en": "selection"
+      },
+      {
+        "de": "die Qualität",
+        "en": "quality"
+      }
+    ],
+    "rule": "Comparative + als: größer als. Equality: so groß wie. Superlative: am größten. gut → besser → am besten.",
+    "speak": "Der Bus ist günstiger als der Zug, aber der Zug ist schneller.",
+    "scenario": "Compare two ways of travelling and explain which you prefer.",
+    "listen": "Das erste Zimmer kostet dreihundert Euro und liegt weit vom Zentrum. Das zweite kostet vierhundert Euro, liegt aber direkt am Bahnhof.",
+    "lq": "Welches Zimmer liegt am Bahnhof?",
+    "lo": [
+      "Das erste",
+      "Das zweite",
+      "Beide"
+    ],
+    "li": 1,
+    "read": "Laptop A kostet 500 € und wiegt 2 kg. Laptop B kostet 700 € und wiegt 1,2 kg. Beide haben 16 GB RAM.",
+    "rq": "Welcher Laptop ist leichter?",
+    "ro": [
+      "A",
+      "B",
+      "Beide gleich"
+    ],
+    "ri": 1,
+    "wp": "Compare two cafés and recommend one with a reason.",
+    "wm": "Das erste Café ist günstiger als das zweite. Das zweite ist aber ruhiger. Ich empfehle es, weil man dort besser lernen kann.",
+    "cues": [
+      [
+        "als"
+      ],
+      [
+        "weil",
+        "denn"
+      ],
+      [
+        "empfehle",
+        "lieber"
+      ]
+    ],
+    "gq": "Der Zug ist schneller ___ der Bus.",
+    "go": [
+      "wie",
+      "als",
+      "so"
+    ],
+    "gi": 1,
+    "ge": "Unequal comparisons use als, not wie."
+  },
+  {
+    "id": "u19",
+    "level": "A2",
+    "topic": "Behörden & Formulare",
+    "icon": "📄",
+    "goal": "Understand administrative instructions and ask for clarification.",
+    "vocab": [
+      {
+        "de": "der Antrag",
+        "en": "application form"
+      },
+      {
+        "de": "die Unterlagen",
+        "en": "documents"
+      },
+      {
+        "de": "die Bescheinigung",
+        "en": "certificate"
+      },
+      {
+        "de": "die Unterschrift",
+        "en": "signature"
+      },
+      {
+        "de": "gültig",
+        "en": "valid"
+      }
+    ],
+    "rule": "Indirect questions: Können Sie mir sagen, welche Unterlagen ich brauche? Yes/no indirect questions use ob; verb at the end.",
+    "speak": "Könnten Sie mir bitte sagen, welche Unterlagen ich für den Antrag brauche?",
+    "scenario": "Ask an office about required documents and how to book an appointment.",
+    "listen": "Für Ihren Termin benötigen Sie Ihren Reisepass und die Anmeldebestätigung. Bitte füllen Sie das Formular vorher online aus.",
+    "lq": "Was soll vorher online ausgefüllt werden?",
+    "lo": [
+      "Der Reisepass",
+      "Die Anmeldebestätigung",
+      "Das Formular"
+    ],
+    "li": 2,
+    "read": "Bitte reichen Sie den Antrag bis zum 31. Januar ein. Unvollständige Anträge können nicht bearbeitet werden. Vergessen Sie Ihre Unterschrift nicht.",
+    "rq": "Was darf nicht fehlen?",
+    "ro": [
+      "Die Unterschrift",
+      "Ein Foto",
+      "Eine Telefonnummer"
+    ],
+    "ri": 0,
+    "wp": "Write an email asking which documents are needed for an appointment.",
+    "wm": "Guten Tag, könnten Sie mir bitte sagen, welche Unterlagen ich zu meinem Termin mitbringen muss? Vielen Dank.",
+    "cues": [
+      [
+        "unterlagen"
+      ],
+      [
+        "termin"
+      ],
+      [
+        "bitte",
+        "könnten"
+      ]
+    ],
+    "gq": "Wissen Sie, wann das Büro ___?",
+    "go": [
+      "öffnet",
+      "öffnen",
+      "öffnest"
+    ],
+    "gi": 0,
+    "ge": "Indirect questions have the finite verb at the end; das Büro takes öffnet."
+  },
+  {
+    "id": "u20",
+    "level": "A2",
+    "topic": "Meinung & Zukunft",
+    "icon": "💬",
+    "goal": "Explain an opinion, a plan and reasons.",
+    "vocab": [
+      {
+        "de": "die Meinung",
+        "en": "opinion"
+      },
+      {
+        "de": "das Ziel",
+        "en": "goal"
+      },
+      {
+        "de": "die Zukunft",
+        "en": "future"
+      },
+      {
+        "de": "hoffen",
+        "en": "to hope"
+      },
+      {
+        "de": "vorhaben",
+        "en": "to intend"
+      }
+    ],
+    "rule": "dass sends the finite verb to the end. Zukunft can be present + time or werden + infinitive. Ich finde, dass …",
+    "speak": "Ich finde, dass Sprachen im Alltag wichtig sind. Nächstes Jahr möchte ich besser Deutsch sprechen.",
+    "scenario": "Explain your future goals and why German is important to you.",
+    "listen": "Lena möchte nächstes Jahr in Deutschland arbeiten. Deshalb besucht sie einen Sprachkurs. Sie findet, dass man eine Sprache am besten im Alltag lernt.",
+    "lq": "Warum besucht Lena den Kurs?",
+    "lo": [
+      "Sie möchte in Deutschland arbeiten",
+      "Sie möchte Urlaub machen",
+      "Sie möchte Lehrerin werden"
+    ],
+    "li": 0,
+    "read": "Ich möchte in Zukunft weniger mit dem Auto fahren. Der öffentliche Verkehr ist oft günstiger. Außerdem kann ich im Zug lesen. Deshalb kaufe ich ein Monatsticket.",
+    "rq": "Warum möchte die Person ein Monatsticket?",
+    "ro": [
+      "Sie möchte öfter Auto fahren",
+      "Sie findet den öffentlichen Verkehr sinnvoll",
+      "Sie mag Züge nicht"
+    ],
+    "ri": 1,
+    "wp": "Write four sentences about your plans for next year and explain why.",
+    "wm": "Nächstes Jahr möchte ich mein Deutsch verbessern. Ich finde, dass Sprachen wichtig sind. Ich werde regelmäßig üben, weil ich in Deutschland arbeiten möchte.",
+    "cues": [
+      [
+        "möchte",
+        "werde"
+      ],
+      [
+        "weil",
+        "denn"
+      ],
+      [
+        "deutsch",
+        "lernen",
+        "arbeiten"
+      ]
+    ],
+    "gq": "Ich finde, dass Deutsch wichtig ___.",
+    "go": [
+      "ist",
+      "sein",
+      "sind"
+    ],
+    "gi": 0,
+    "ge": "The finite verb ist goes to the end of the dass-clause."
+  }
+]
